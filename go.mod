@@ -3,7 +3,7 @@ module breakout
 go 1.26.0
 
 require (
-	github.com/hajimehoshi/ebiten/v2 v2.10.6
+	github.com/hajimehoshi/ebiten/v2 v2.10.7
 	golang.org/x/image v0.48.0
 )
 
